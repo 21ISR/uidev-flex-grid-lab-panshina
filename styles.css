@@ -21,7 +21,7 @@ body {
     background: #fff;
     display: grid;
     grid-template-rows: auto 1fr auto;
-    grid-template-columns: 150px 1fr;
+    grid-template-columns: 1fr 2fr;
 }
 
 /* Хедер (флекс) */
